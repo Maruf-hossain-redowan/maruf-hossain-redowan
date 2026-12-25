@@ -1,28 +1,27 @@
 <div align="left">
 
-# Maruf Hossain
+# Hi there, I'm Maruf Hossain 👋
 
 **Diploma in Computer Science & Technology Student** · Web, Database & Embedded Systems  
 📍 Gazipur, Bangladesh
 
 </div>
 
-I build structured software applications, database-backed web systems, and microcontroller prototypes—turning academic coursework and hardware experiments into documented, reusable repositories.
+I build structured software applications, database-backed web systems, and microcontroller prototypes—turning academic labs and hardware experiments into documented, reusable repositories.
 
 ### Highlights
 
 - **Software & Web:** Library Management, Inventory Management, E-Commerce, and School Management repositories
 - **Embedded & Labs:** Arduino ultrasonic radar detection (`HC-SR04`, servo motor, serial visualization) and OOP coursework
-- **Focus Areas:** Clean backend logic, relational MySQL schema design, and reliable hardware-software integration
+- **Focus Areas:** Clean backend architecture, relational MySQL schema design, and reliable hardware-software integration
 
-### Tech Stack & Tools
+### Tech Stack
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Java · PHP · Python · HTML5 |
+| **Databases** | MySQL |
+| **Hardware & Tools** | Arduino · VS Code · Git |
 
 ### Featured Work
 
@@ -33,5 +32,5 @@ I build structured software applications, database-backed web systems, and micro
 
 ### Contact
 
-- **Email:** `redowanraj45@gmail.com`
-- **Portfolio / Demo:
+- **Email:** `redowanraj45@gmail.com.com`
+- **Portfolio / Demo:[]
